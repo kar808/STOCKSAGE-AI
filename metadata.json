@@ -1,0 +1,6 @@
+{
+  "name": "StockSage AI",
+  "description": "AI-powered stock market analysis and recommendation system with LSTM forecasting and Gemini insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
